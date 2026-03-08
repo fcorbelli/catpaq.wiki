@@ -10,7 +10,7 @@ Catpaq handles the interaction with zpaqfranz for you — you never have to type
 
 ## What Catpaq is NOT
 
-Catpaq does **not** compress or decompress files by itself. It is purely a front-end. The actual work is always done by `zpaqfranz` (an external executable that must be present in the same folder as `catpaq`).
+Catpaq does **not** compress or decompress files by itself. It is purely a front-end. The actual work is always done by `zpaqfranz` (an external executable that must be present in the same folder as `catpaq`, +`zpaqfranz.dll` on Win64 ).
 
 ---
 
@@ -32,9 +32,9 @@ catpaq.exe  ←→  zpaqfranz.exe   (process, pipe)
                zpaqfranz.dll    (Windows only — fast listing via DLL call)
 ```
 
-On **Windows**, the archive listing (`pakka … -all`) is performed by calling the DLL directly in-process for maximum speed. All other operations (extract, test, add, hash) always spawn `zpaqfranz.exe` as a child process and read its stdout through a pipe.
+On **Windows**, the archive listing (`pakka … -catpaqmode -all`) is performed by calling the DLL directly in-process for maximum speed. All other operations (extract, test, add, hash) always spawn `zpaqfranz.exe` as a child process and read its stdout through a pipe.
 
-On **macOS** and **Linux**, the DLL is not used; all operations go through the `zpaqfranz` executable.
+On **macOS** and **Linux**, the DLL is not used; all operations go through the `zpaqfranz` executable (as today).
 
 ---
 
