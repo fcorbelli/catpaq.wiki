@@ -1,6 +1,6 @@
-# Catpaq — Wiki
+# catpaq — Wiki
 
-**Catpaq** is a graphical front-end for [zpaqfranz](https://github.com/fcorbelli/zpaqfranz), a high-performance archiver based on the ZPAQ format. It lets you browse, extract, test and hash files inside `.zpaq` and `.zpaq.franzen` archives through a point-and-click interface, while retaining full access to zpaqfranz's power features.
+**catpaq** is a graphical front-end for [zpaqfranz](https://github.com/fcorbelli/zpaqfranz), a high-performance archiver based on the ZPAQ format. It lets you create, browse, extract, test and hash files inside `.zpaq` and `.zpaq.franzen` archives through a point-and-click interface, while retaining full access to zpaqfranz's power features.
 
 ---
 
