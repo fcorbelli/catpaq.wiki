@@ -6,15 +6,32 @@
 
 ## Pages
 
+### Using Catpaq
+
 | Page | Description |
 |------|-------------|
-| [Overview](Overview) | What Catpaq does and how it works |
-| [Installation](Installation) | Requirements and first-run setup |
-| [Tab Archive](Tab-Archive) | Browsing archive contents, versions, Time Machine |
+| [Overview](Overview) | What Catpaq does, its architecture and security model |
+| [Installation](Installation) | Requirements, first-run setup, configuration file |
+| [Keyboard Shortcuts](Keyboard-Shortcuts) | All keyboard shortcuts in one place |
+
+### Working with archives
+
+| Page | Description |
+|------|-------------|
+| [Tab Archive](Tab-Archive) | Browsing archive contents and versions |
 | [Time Machine](Time-Machine) | Navigating version history, extracting from a specific version |
 | [Tab Add](Tab-Add) | File browser, adding files, hashing |
+| [Adding Files](Adding-Files) | Step-by-step guide to adding files to an archive |
 | [Extract and Test](Extract-and-Test) | The Extract / Test dialog in detail |
-| [Settings](Settings) | Zoom, font, language, file associations |
+| [Hashing](Hashing) | All supported hash algorithms and how to use them |
+
+### Reference
+
+| Page | Description |
+|------|-------------|
+| [Tab Log](Tab-Log) | The log console, bridge debug logging |
+| [Encryption](Encryption) | AES and Franzen encryption, password handling |
+| [Settings](Settings) | Zoom, font, language, history, file associations, updates |
 | [Command Line](Command-Line) | Opening archives and passing passwords from the shell |
 | [FAQ](FAQ) | Common questions and troubleshooting |
 

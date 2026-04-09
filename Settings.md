@@ -45,6 +45,27 @@ To add a new language, create a file named `languages_<yourname>.ini` in the sam
 
 ---
 
+## Save history of recent paths
+
+The **Save history of recent paths** checkbox controls whether Catpaq remembers the folders and archives you have visited recently.
+
+When enabled (default):
+- The **path bar** in the Browse tab is a drop-down. The last 10 visited folders appear in the list for quick navigation. Selecting a past folder from the drop-down navigates to it immediately.
+- The **Extract dialog** remembers the last 10 destination folders used for extraction.
+- The **Archive dialog** remembers the last 10 archives opened.
+
+When disabled, no history is saved and the drop-downs show only the current value. Unchecking the checkbox immediately erases all stored history from the INI file.
+
+History is stored in the INI file under the sections `[RecentAddPaths]`, `[RecentExtractPaths]` and `[RecentArchives]`.
+
+---
+
+## Check for updates at startup
+
+The **Check for updates at startup** checkbox (below the Internet Update button) controls whether Catpaq automatically checks for a newer version when it starts. When enabled, the check runs silently in the background; a notification is shown only if a new version is found.
+
+---
+
 ## Internet Update (Windows only)
 
 The **Check for update** button connects to the official GitHub release page and compares the current build number with the latest available version.

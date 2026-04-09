@@ -9,10 +9,10 @@ The **Add** tab is a built-in file browser. It lets you navigate your filesystem
 The top bar contains:
 
 - **Drive selector** (Windows): drop-down to switch between drives.
-- **Path box**: shows the current folder. You can type a path directly and press Enter.
-- **Up button (`..`)**: navigate to the parent folder.
-- **Refresh button**: reload the current folder.
-- **Filter box**: live filter by file name substring.
+- **Path bar** (drop-down): shows the current folder. You can type a path directly and press `Enter` to navigate to it. The drop-down lists the last 10 folders you have visited; selecting one navigates there immediately. History is saved to the INI file and can be disabled in [Settings](Settings#save-history-of-recent-paths).
+- **Up button (`..`)**: navigate to the parent folder (`Backspace` also works).
+- **Refresh button**: reload the current folder (`F5` also works).
+- **Filter box**: type and press `Enter` to filter by file name substring.
 
 Double-clicking a folder navigates into it. Double-clicking a `.zpaq` or `.zpaq.franzen` file opens it in **Archive Browse Mode** (see below).
 
